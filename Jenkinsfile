@@ -17,15 +17,17 @@ pipeline {
             }
         }
 
-      stage('SonarQube Scan') {
+     stage('SonarQube Scan') {
             steps {
                 withCredentials([string(credentialsId: 'sonar-token', variable: 'SONAR_TOKEN')]) {
                     sh '''
                         docker run --rm \
-                          -e SONAR_HOST_URL="${SONAR_URL}" \
-                          -e SONAR_SCANNER_OPTS="-Dsonar.projectKey=my-website -Dsonar.projectName=my-website -Dsonar.token=${SONAR_TOKEN}" \
                           -v "$(pwd):/usr/src" \
-                          sonarsource/sonar-scanner-cli
+                          sonarsource/sonar-scanner-cli \
+                          -Dsonar.host.url="${SONAR_URL}" \
+                          -Dsonar.projectKey=my-website \
+                          -Dsonar.projectName=my-website \
+                          -Dsonar.token="${SONAR_TOKEN}"
                     '''
                 }
             }
