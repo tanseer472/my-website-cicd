@@ -17,7 +17,7 @@ pipeline {
             }
         }
 
-        stage('SonarQube Scan') {
+      stage('SonarQube Scan') {
             steps {
                 withCredentials([string(credentialsId: 'sonar-token', variable: 'SONAR_TOKEN')]) {
                     sh '''
@@ -30,7 +30,6 @@ pipeline {
                 }
             }
         }
-
         stage('Deploy to Port 80') {
             steps {
                 sshagent(['docker-server-ssh']) {
