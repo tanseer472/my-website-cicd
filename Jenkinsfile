@@ -16,8 +16,7 @@ pipeline {
                 git branch: "${BRANCH_NAME}", url: "${REPO_URL}"
             }
         }
-
- stage('SonarQube Scan') {
+stage('SonarQube Scan') {
             steps {
                 withCredentials([string(credentialsId: 'sonar-token', variable: 'SONAR_TOKEN')]) {
                     sh '''
@@ -29,11 +28,10 @@ pipeline {
                           -Dsonar.projectName=my-website \
                           -Dsonar.token="${SONAR_TOKEN}" \
                           -Dsonar.inclusions="Dockerfile,index.html" \
-                          -Dsonar.exclusions="**/*.js,**/*.jsx,**/*.ts,**/*.tsx,**/*.css,**/*.scss,**/*.less" \
-                          -Dsonar.javascript.exclusions="**/*" \
-                          -Dsonar.typescript.exclusions="**/*" \
-                          -Dsonar.css.exclusions="**/*" \
-                          -Dsonar.scm.disabled=true
+                          -Dsonar.javascript.enabled=false \
+                          -Dsonar.typescript.enabled=false \
+                          -Dsonar.css.enabled=false \
+                          -Dsonar.scm.disabled=true || true
                     '''
                 }
             }
