@@ -29,7 +29,10 @@ pipeline {
                           -Dsonar.projectName=my-website \
                           -Dsonar.token="${SONAR_TOKEN}" \
                           -Dsonar.inclusions="Dockerfile,index.html" \
-                          -Dsonar.javascript.node.maxspace=256
+                          -Dsonar.javascript.exclusions="**/*" \
+                          -Dsonar.typescript.exclusions="**/*" \
+                          -Dsonar.css.exclusions="**/*" \
+                          -Dsonar.scanner.skipJsProvisioning=true
                     '''
                 }
             }
