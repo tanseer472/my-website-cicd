@@ -3,81 +3,318 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Awan Motors Khushab | Premium Automotive Showroom</title>
+  <title>Awan Motors Khushab — Car Showroom</title>
   <style>
     :root {
-      --bg-dark: #060911;
-      --glass: rgba(10, 15, 28, 0.76);
-      --glass-strong: rgba(12, 18, 34, 0.9);
-      --glass-card: rgba(16, 24, 43, 0.74);
-      --border: rgba(255, 255, 255, 0.14);
-      --border-amber: rgba(245, 158, 11, 0.45);
+      --bg: #0f172a;
+      --card: #1e293b;
       --text: #f8fafc;
-      --muted: #cbd5e1;
-      --dim: #94a3b8;
-      --amber: #f59e0b;
-      --amber-hover: #fbbf24;
-      --emerald: #10b981;
-      --shadow: 0 22px 50px rgba(0, 0, 0, 0.55);
-      --radius-lg: 20px;
-      --radius-md: 14px;
-      --bg-car-url: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 900' preserveAspectRatio='xMidYMid slice'%3E%3Cdefs%3E%3CradialGradient id='glow' cx='62%25' cy='56%25' r='55%25'%3E%3Cstop offset='0%25' stop-color='%23f59e0b' stop-opacity='0.22'/%3E%3Cstop offset='45%25' stop-color='%231e3a8a' stop-opacity='0.18'/%3E%3Cstop offset='100%25' stop-color='%23050811' stop-opacity='1'/%3E%3C/radialGradient%3E%3ClinearGradient id='road' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%230a0f1d' stop-opacity='0.2'/%3E%3Cstop offset='100%25' stop-color='%2303050a' stop-opacity='0.96'/%3E%3C/linearGradient%3E%3ClinearGradient id='bodyGrad' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23334155'/%3E%3Cstop offset='50%25' stop-color='%231e293b'/%3E%3Cstop offset='100%25' stop-color='%230f172a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1600' height='900' fill='%23050811'/%3E%3Crect width='1600' height='900' fill='url(%23glow)'/%3E%3Cg stroke='%23ffffff' stroke-opacity='0.05' stroke-width='1'%3E%3Cline x1='0' y1='150' x2='1600' y2='150'/%3E%3Cline x1='0' y1='320' x2='1600' y2='320'/%3E%3Cline x1='800' y1='0' x2='800' y2='900'/%3E%3C/g%3E%3Cellipse cx='860' cy='680' rx='640' ry='115' fill='%23f59e0b' opacity='0.09'/%3E%3Crect y='620' width='1600' height='280' fill='url(%23road)'/%3E%3Cg transform='translate(250, 395)'%3E%3Cpath d='M75 185 C85 135, 145 108, 255 96 L455 24 C510 8, 610 6, 685 16 L885 78 C995 92, 1065 118, 1085 165 L1105 208 L45 208 Z' fill='url(%23bodyGrad)' stroke='%23f59e0b' stroke-opacity='0.35' stroke-width='2'/%3E%3Cpath d='M465 36 L675 30 L840 82 L415 82 Z' fill='%23090d16' opacity='0.88'/%3E%3Cpath d='M135 128 L235 128 L205 152 L115 152 Z' fill='%23fde68a' opacity='0.85'/%3E%3Cpath d='M955 112 L1065 126 L1055 148 L950 138 Z' fill='%23ef4444' opacity='0.75'/%3E%3Cg transform='translate(245, 198)'%3E%3Ccircle r='68' fill='%23090d16' stroke='%23475569' stroke-width='8'/%3E%3Ccircle r='42' fill='%231e293b' stroke='%23f59e0b' stroke-opacity='0.6' stroke-width='3'/%3E%3Ccircle r='14' fill='%2394a3b8'/%3E%3C/g%3E%3Cg transform='translate(875, 198)'%3E%3Ccircle r='68' fill='%23090d16' stroke='%23475569' stroke-width='8'/%3E%3Ccircle r='42' fill='%231e293b' stroke='%23f59e0b' stroke-opacity='0.6' stroke-width='3'/%3E%3Ccircle r='14' fill='%2394a3b8'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      --muted: #94a3b8;
+      --accent: #ef4444;
+      --accent-hover: #dc2626;
+      --border: #334155;
     }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.5; }
+    a { color: inherit; text-decoration: none; }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
-      color: var(--text);
-      background-color: var(--bg-dark);
-      min-height: 100vh;
-      overflow-x: hidden;
-      position: relative;
-    }
-
-    /* Full-Viewport Car Background Layer */
-    .car-bg-layer {
-      position: fixed;
-      inset: 0;
-      z-index: -2;
-      background-image: var(--bg-car-url);
-      background-size: cover;
-      background-position: center center;
-      background-repeat: no-repeat;
-      transform: scale(1.03);
-      filter: contrast(1.06) saturate(1.08);
-    }
-
-    .car-bg-overlay {
-      position: fixed;
-      inset: 0;
-      z-index: -1;
-      background:
-        linear-gradient(180deg,
-          rgba(5, 8, 17, 0.72) 0%,
-          rgba(7, 11, 22, 0.64) 45%,
-          rgba(5, 8, 17, 0.88) 100%
-        ),
-        radial-gradient(circle at 80% 20%, rgba(245, 158, 11, 0.14), transparent 45%);
-      pointer-events: none;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    /* Navigation */
     header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: var
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(15, 23, 42, 0.92); backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      max-width: 1140px; margin: 0 auto; padding: 14px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .brand { font-size: 1.25rem; font-weight: 800; letter-spacing: 0.4px; }
+    .brand span { color: var(--accent); }
+    .nav-links { display: flex; gap: 20px; font-size: 0.95rem; color: var(--muted); }
+    .nav-links a:hover { color: var(--text); }
+
+    .hero {
+      max-width: 1140px; margin: 0 auto; padding: 56px 20px 40px;
+      display: grid; gap: 24px;
+    }
+    .hero h1 { font-size: clamp(2rem, 4.5vw, 3.2rem); line-height: 1.15; }
+    .hero p { color: var(--muted); max-width: 640px; }
+
+    .filter-bar {
+      display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px;
+    }
+    .filter-bar input, .filter-bar select {
+      background: var(--card); color: var(--text); border: 1px solid var(--border);
+      padding: 10px 14px; border-radius: 8px; font-size: 0.95rem;
+    }
+    .btn {
+      background: var(--accent); color: #fff; border: none;
+      padding: 10px 16px; border-radius: 8px; font-weight: 600; cursor: pointer;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    .btn-outline {
+      background: transparent; border: 1px solid var(--border); color: var(--text);
+      padding: 8px 12px; border-radius: 8px; cursor: pointer; font-size: 0.9rem;
+    }
+    .btn-outline:hover { border-color: var(--text); }
+
+    section { max-width: 1140px; margin: 0 auto; padding: 36px 20px; }
+    .section-title { font-size: 1.5rem; margin-bottom: 18px; }
+
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 20px;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      overflow: hidden; display: flex; flex-direction: column;
+    }
+    .card img { width: 100%; height: 180px; object-fit: cover; background: #0b1120; }
+    .card-body { padding: 16px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+    .price { font-size: 1.15rem; font-weight: 700; color: #fca5a5; }
+    .meta { font-size: 0.88rem; color: var(--muted); }
+    .card-actions { margin-top: auto; display: flex; gap: 8px; }
+
+    .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+    .panel {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px;
+    }
+    .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
+    .field label { font-size: 0.9rem; color: var(--muted); }
+    .field input, .field select, .field textarea {
+      background: var(--bg); color: var(--text); border: 1px solid var(--border);
+      padding: 10px 12px; border-radius: 8px; font-size: 0.95rem;
+    }
+
+    dialog {
+      margin: auto; background: var(--card); color: var(--text);
+      border: 1px solid var(--border); border-radius: 12px; padding: 22px; max-width: 460px; width: 92%;
+    }
+    dialog::backdrop { background: rgba(0, 0, 0, 0.65); }
+    .modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+
+    footer {
+      border-top: 1px solid var(--border); margin-top: 40px;
+      padding: 24px 20px; text-align: center; color: var(--muted); font-size: 0.9rem;
+    }
+    .status { margin-top: 10px; font-size: 0.9rem; color: #86efac; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="#">Awan <span>Motors</span> Khushab</a>
+      <div class="nav-links">
+        <a href="#inventory">Cars</a>
+        <a href="#emi">EMI Calculator</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>Trusted Cars at Awan Motors Khushab</h1>
+      <p>Inspect clean local and imported vehicles, estimate monthly installments in PKR, and book a visit or test drive in Khushab.</p>
+      <div class="filter-bar">
+        <input id="searchInput" type="search" placeholder="Search model (e.g. Corolla, Alto)..." />
+        <select id="typeFilter">
+          <option value="all">All Types</option>
+          <option value="Sedan">Sedan</option>
+          <option value="Hatchback">Hatchback</option>
+          <option value="SUV">SUV</option>
+        </select>
+        <select id="sortSelect">
+          <option value="default">Sort: Featured</option>
+          <option value="low">Price: Low to High</option>
+          <option value="high">Price: High to Low</option>
+        </select>
+      </div>
+    </div>
+
+    <section id="inventory">
+      <h2 class="section-title">Available Stock</h2>
+      <div id="carGrid" class="grid"></div>
+    </section>
+
+    <section id="emi">
+      <h2 class="section-title">Installment &amp; Contact</h2>
+      <div class="two-col">
+        <div class="panel">
+          <h3 style="margin-bottom: 12px;">Monthly EMI Calculator (PKR)</h3>
+          <div class="field">
+            <label for="carPrice">Car Price (PKR)</label>
+            <input id="carPrice" type="number" value="4500000" min="500000" step="50000" />
+          </div>
+          <div class="field">
+            <label for="downPayment">Down Payment (PKR)</label>
+            <input id="downPayment" type="number" value="1500000" min="0" step="50000" />
+          </div>
+          <div class="two-col" style="gap: 10px;">
+            <div class="field">
+              <label for="rate">Annual Markup (%)</label>
+              <input id="rate" type="number" value="16" min="0" max="40" step="0.5" />
+            </div>
+            <div class="field">
+              <label for="years">Tenure (Years)</label>
+              <select id="years">
+                <option value="1">1 Year</option>
+                <option value="2">2 Years</option>
+                <option value="3" selected>3 Years</option>
+                <option value="5">5 Years</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn" id="calcBtn" type="button">Calculate EMI</button>
+          <p id="emiResult" class="status" style="color: var(--text); font-weight: 700; margin-top: 14px;"></p>
+        </div>
+
+        <div class="panel" id="contact">
+          <h3 style="margin-bottom: 12px;">Showroom Inquiry / Sell Your Car</h3>
+          <form id="inquiryForm">
+            <div class="field">
+              <label for="name">Your Name</label>
+              <input id="name" type="text" required placeholder="e.g. Usman Awan" />
+            </div>
+            <div class="field">
+              <label for="phone">Phone / WhatsApp</label>
+              <input id="phone" type="tel" required placeholder="03XX-XXXXXXX" />
+            </div>
+            <div class="field">
+              <label for="message">Details</label>
+              <textarea id="message" rows="3" placeholder="Which car you want to inspect or details of the car you want to sell..."></textarea>
+            </div>
+            <button class="btn" type="submit">Send Inquiry</button>
+            <p id="formStatus" class="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="bookingModal">
+    <div class="modal-head">
+      <h3 id="modalTitle">Book Test Drive</h3>
+      <button class="btn-outline" id="closeModal" type="button">Close</button>
+    </div>
+    <form id="bookingForm">
+      <div class="field">
+        <label for="buyerName">Name</label>
+        <input id="buyerName" type="text" required />
+      </div>
+      <div class="field">
+        <label for="buyerPhone">Phone</label>
+        <input id="buyerPhone" type="tel" required />
+      </div>
+      <div class="field">
+        <label for="visitDate">Preferred Date</label>
+        <input id="visitDate" type="date" required />
+      </div>
+      <button class="btn" type="submit">Confirm Booking</button>
+      <p id="bookingStatus" class="status"></p>
+    </form>
+  </dialog>
+
+  <footer>
+    Awan Motors Khushab • Main Sargodha Road, Khushab, Punjab • Mon–Sat 9:00 AM – 8:00 PM
+  </footer>
+
+  <script>
+    const cars = [
+      { id: 1, name: "Toyota Corolla Altis 1.6", type: "Sedan", year: 2022, mileage: "34,000 km", price: 5650000, img: "https://unsplash.com" },
+      { id: 2, name: "Suzuki Alto VXL AGS", type: "Hatchback", year: 2024, mileage: "9,500 km", price: 2980000, img: "https://unsplash.com" },
+      { id: 3, name: "Honda Civic RS Turbo", type: "Sedan", year: 2023, mileage: "18,000 km", price: 8450000, img: "https://unsplash.com" },
+      { id: 4, name: "Kia Sportage AWD", type: "SUV", year: 2022, mileage: "29,000 km", price: 7900000, img: "https://unsplash.com" }
+    ];
+
+    const grid = document.getElementById("carGrid");
+    const searchInput = document.getElementById("searchInput");
+    const typeFilter = document.getElementById("typeFilter");
+    const sortSelect = document.getElementById("sortSelect");
+
+    const formatPKR = (n) => "PKR " + Number(n).toLocaleString("en-PK");
+
+    function renderCars() {
+      const q = searchInput.value.trim().toLowerCase();
+      const type = typeFilter.value;
+      const sort = sortSelect.value;
+
+      let list = cars.filter(c =>
+        (type === "all" || c.type === type) &&
+        (!q || c.name.toLowerCase().includes(q) || c.type.toLowerCase().includes(q))
+      );
+
+      if (sort === "low") list.sort((a, b) => a.price - b.price);
+      if (sort === "high") list.sort((a, b) => b.price - a.price);
+
+      grid.innerHTML = list.length ? list.map(c => `
+        <article class="card">
+          <img src="${c.img}" alt="${c.name}" />
+          <div class="card-body">
+            <h3>${c.name}</h3>
+            <div class="meta">${c.year} • ${c.type} • ${c.mileage}</div>
+            <div class="price">${formatPKR(c.price)}</div>
+            <div class="card-actions">
+              <button class="btn" onclick="openBooking('${c.name}')">Book Visit</button>
+              <button class="btn-outline" onclick="useForEmi(${c.price})">Calc EMI</button>
+            </div>
+          </div>
+        </article>
+      `).join("") : `<p class="meta">No cars match your filter.</p>`;
+    }
+
+    function useForEmi(price) {
+      document.getElementById("carPrice").value = price;
+      document.getElementById("downPayment").value = Math.round(price * 0.3);
+      calcEmi();
+      document.getElementById("emi").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function calcEmi() {
+      const price = Math.max(0, Number(document.getElementById("carPrice").value) || 0);
+      const down = Math.min(price, Math.max(0, Number(document.getElementById("downPayment").value) || 0));
+      const rate = Math.max(0, Number(document.getElementById("rate").value) || 0) / 100 / 12;
+      const months = (Number(document.getElementById("years").value) || 3) * 12;
+      const principal = price - down;
+
+      const emi = rate === 0
+        ? principal / months
+        : (principal * rate * Math.pow(1 + rate, months)) / (Math.pow(1 + rate, months) - 1);
+
+      document.getElementById("emiResult").textContent =
+        `Estimated Monthly Installment: ${formatPKR(Math.round(emi))} (Loan: ${formatPKR(principal)})`;
+    }
+
+    const modal = document.getElementById("bookingModal");
+    let selectedCar = "";
+    function openBooking(carName) {
+      selectedCar = carName;
+      document.getElementById("modalTitle").textContent = `Book Visit — ${carName}`;
+      document.getElementById("bookingStatus").textContent = "";
+      modal.showModal();
+    }
+
+    document.getElementById("closeModal").addEventListener("click", () => modal.close());
+    document.getElementById("bookingForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("buyerName").value;
+      document.getElementById("bookingStatus").textContent =
+        `Request noted for ${name} (${selectedCar}). Awan Motors Khushab will call you.`;
+      e.target.reset();
+    });
+
+    document.getElementById("inquiryForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      document.getElementById("formStatus").textContent =
+        "Shukriya! Your inquiry has been saved for Awan Motors Khushab.";
+      e.target.reset();
+    });
+
+    searchInput.addEventListener("input", renderCars);
+    typeFilter.addEventListener("change", renderCars);
+    sortSelect.addEventListener("change", renderCars);
+    document.getElementById("calcBtn").addEventListener("click", calcEmi);
+
+    renderCars();
+    calcEmi();
+  </script>
+</body>
+</html>
