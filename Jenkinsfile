@@ -29,10 +29,11 @@ pipeline {
                           -Dsonar.projectName=my-website \
                           -Dsonar.token="${SONAR_TOKEN}" \
                           -Dsonar.inclusions="Dockerfile,index.html" \
+                          -Dsonar.exclusions="**/*.js,**/*.jsx,**/*.ts,**/*.tsx,**/*.css,**/*.scss,**/*.less" \
                           -Dsonar.javascript.exclusions="**/*" \
                           -Dsonar.typescript.exclusions="**/*" \
                           -Dsonar.css.exclusions="**/*" \
-                          -Dsonar.scanner.skipJsProvisioning=true
+                          -Dsonar.scm.disabled=true
                     '''
                 }
             }
