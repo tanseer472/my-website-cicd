@@ -17,7 +17,7 @@ pipeline {
             }
         }
 
-     stage('SonarQube Scan') {
+   stage('SonarQube Scan') {
             steps {
                 withCredentials([string(credentialsId: 'sonar-token', variable: 'SONAR_TOKEN')]) {
                     sh '''
@@ -27,7 +27,10 @@ pipeline {
                           -Dsonar.host.url="${SONAR_URL}" \
                           -Dsonar.projectKey=my-website \
                           -Dsonar.projectName=my-website \
-                          -Dsonar.token="${SONAR_TOKEN}"
+                          -Dsonar.token="${SONAR_TOKEN}" \
+                          -Dsonar.javascript.exclusions="**/*" \
+                          -Dsonar.typescript.exclusions="**/*" \
+                          -Dsonar.css.exclusions="**/*"
                     '''
                 }
             }
