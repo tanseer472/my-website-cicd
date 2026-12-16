@@ -1,927 +1,332 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Awan Motors Khushab | Luxury &amp; Tanseer Abbas Car Showroom</title>
-  <style>
-    :root {
-      --bg-base: #05070d;
-      --glass-nav: rgba(7, 10, 19, 0.72);
-      --glass-card: rgba(13, 19, 34, 0.68);
-      --glass-modal: rgba(10, 15, 28, 0.94);
-      --border-soft: rgba(255, 255, 255, 0.14);
-      --border-gold: rgba(245, 158, 11, 0.45);
-      --text-main: #f8fafc;
-      --text-muted: #cbd5e1;
-      --text-soft: #94a3b8;
-      --gold: #f59e0b;
-      --gold-bright: #fcd34d;
-      --gold-dark: #b45309;
-      --success: #34d399;
-      --shadow-deep: 0 25px 60px rgba(0, 0, 0, 0.65);
-      --radius-xl: 24px;
-      --radius-lg: 18px;
-      --radius-md: 12px;
-      --bg-car-url: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1920 1080' preserveAspectRatio='xMidYMid slice'%3E%3Cdefs%3E%3CradialGradient id='spot' cx='58%25' cy='52%25' r='55%25'%3E%3Cstop offset='0%25' stop-color='%23f59e0b' stop-opacity='0.28'/%3E%3Cstop offset='38%25' stop-color='%231d4ed8' stop-opacity='0.14'/%3E%3Cstop offset='100%25' stop-color='%2305070d' stop-opacity='1'/%3E%3C/radialGradient%3E%3ClinearGradient id='floorGrad' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%23090d18' stop-opacity='0.15'/%3E%3Cstop offset='45%25' stop-color='%230b101d' stop-opacity='0.78'/%3E%3Cstop offset='100%25' stop-color='%23030509' stop-opacity='0.98'/%3E%3C/linearGradient%3E%3ClinearGradient id='carPaint' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23475569'/%3E%3Cstop offset='35%25' stop-color='%231e293b'/%3E%3Cstop offset='75%25' stop-color='%230f172a'/%3E%3Cstop offset='100%25' stop-color='%23060911'/%3E%3C/linearGradient%3E%3ClinearGradient id='rimGold' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23fde68a'/%3E%3Cstop offset='55%25' stop-color='%23f59e0b'/%3E%3Cstop offset='100%25' stop-color='%2392400e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1920' height='1080' fill='%2305070d'/%3E%3Crect width='1920' height='1080' fill='url(%23spot)'/%3E%3Cg stroke='%23f59e0b' stroke-opacity='0.11' stroke-width='2'%3E%3Cline x1='180' y1='0' x2='760' y2='620'/%3E%3Cline x1='520' y1='0' x2='960' y2='620'/%3E%3Cline x1='1400' y1='0' x2='1160' y2='620'/%3E%3Cline x1='1740' y1='0' x2='1360' y2='620'/%3E%3C/g%3E%3Cellipse cx='1060' cy='765' rx='760' ry='135' fill='%23f59e0b' opacity='0.12'/%3E%3Crect y='655' width='1920' height='425' fill='url(%23floorGrad)'/%3E%3Cg transform='translate(340, 435)'%3E%3Cellipse cx='720' cy='315' rx='660' ry='48' fill='%23000000' opacity='0.72'/%3E%3Cpath d='M55 235 C68 175, 135 142, 275 124 L535 34 C615 10, 745 8, 845 22 L1115 98 C1265 116, 1355 146, 1385 202 L1412 252 L32 252 Z' fill='url(%23carPaint)' stroke='url(%23rimGold)' stroke-width='2.5'/%3E%3Cpath d='M548 48 L825 38 L1055 102 L485 102 Z' fill='%23070b14' opacity='0.92'/%3E%3Cpath d='M130 162 L265 158 L225 190 L105 190 Z' fill='%23fef3c7' opacity='0.9'/%3E%3Cpath d='M1215 138 L1365 156 L1352 184 L1208 170 Z' fill='%23ef4444' opacity='0.82'/%3E%3Cg transform='translate(320, 245)'%3E%3Ccircle r='86' fill='%23060911' stroke='%23334155' stroke-width='10'/%3E%3Ccircle r='58' fill='%23111827' stroke='url(%23rimGold)' stroke-width='4'/%3E%3Ccircle r='20' fill='url(%23rimGold)'/%3E%3C/g%3E%3Cg transform='translate(1135, 245)'%3E%3Ccircle r='86' fill='%23060911' stroke='%23334155' stroke-width='10'/%3E%3Ccircle r='58' fill='%23111827' stroke='url(%23rimGold)' stroke-width='4'/%3E%3Ccircle r='20' fill='url(%23rimGold)'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
-      color: var(--text-main);
-      background-color: var(--bg-base);
-      min-height: 100vh;
-      overflow-x: hidden;
-      position: relative;
-      line-height: 1.6;
-    }
-
-    /* Full-Screen Car Backdrop */
-    .bg-car-photo {
-      position: fixed;
-      inset: 0;
-      z-index: -2;
-      background-image: var(--bg-car-url);
-      background-size: cover;
-      background-position: center center;
-      background-repeat: no-repeat;
-      filter: contrast(1.08) saturate(1.12);
-    }
-
-    .bg-car-vignette {
-      position: fixed;
-      inset: 0;
-      z-index: -1;
-      background:
-        linear-gradient(180deg,
-          rgba(5, 7, 13, 0.72) 0%,
-          rgba(7, 11, 20, 0.56) 45%,
-          rgba(5, 7, 13, 0.88) 100%
-        ),
-        radial-gradient(circle at 75% 25%, rgba(245, 158, 11, 0.16), transparent 48%);
-      pointer-events: none;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    /* Header */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      background: var(--glass-nav);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border-bottom: 1px solid var(--border-soft);
-    }
-
-    .nav-inner {
-      max-width: 1240px;
-      margin: 0 auto;
-      padding: 16px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 18px;
-      flex-wrap: wrap;
-    }
-
-    .logo {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      font-size: 1.3rem;
-      font-weight: 800;
-      letter-spacing: 0.3px;
-    }
-
-    .logo-mark {
-      width: 42px;
-      height: 42px;
-      border-radius: 12px;
-      display: grid;
-      place-items: center;
-      background: linear-gradient(135deg, var(--gold-bright), var(--gold), var(--gold-dark));
-      color: #070a12;
-      font-weight: 900;
-      font-size: 1rem;
-      box-shadow: 0 10px 26px rgba(245, 158, 11, 0.35);
-    }
-
-    .logo span {
-      color: var(--gold);
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 24px;
-      font-size: 0.95rem;
-      font-weight: 500;
-    }
-
-    .nav-links a {
-      color: var(--text-muted);
-      transition: color 0.2s ease;
-    }
-
-    .nav-links a:hover {
-      color: var(--gold);
-    }
-
-    .btn-gold {
-      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
-      color: #070a12;
-      font-weight: 700;
-      border: none;
-      border-radius: 12px;
-      padding: 12px 22px;
-      cursor: pointer;
-      font-size: 0.96rem;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      box-shadow: 0 10px 24px rgba(245, 158, 11, 0.25);
-      transition: transform 0.18s ease, filter 0.2s ease;
-    }
-
-    .btn-gold:hover {
-      transform: translateY(-2px);
-      filter: brightness(1.05);
-    }
-
-    .btn-outline {
-      background: rgba(255, 255, 255, 0.06);
-      color: var(--text-main);
-      font-weight: 600;
-      border: 1px solid var(--border-soft);
-      border-radius: 12px;
-      padding: 12px 22px;
-      cursor: pointer;
-      font-size: 0.96rem;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      transition: background 0.2s ease, border-color 0.2s ease;
-    }
-
-    .btn-outline:hover {
-      background: rgba(255, 255, 255, 0.13);
-      border-color: var(--border-gold);
-    }
-
-    /* Hero Section */
-    .hero {
-      max-width: 1240px;
-      margin: 0 auto;
-      padding: 84px 24px 56px;
-      display: grid;
-      grid-template-columns: 1.35fr 0.85fr;
-      gap: 28px;
-      align-items: end;
-    }
-
-    .hero-glass {
-      background: var(--glass-card);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius-xl);
-      padding: 40px;
-      box-shadow: var(--shadow-deep);
-    }
-
-    .pill {
-      display: inline-block;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: rgba(245, 158, 11, 0.14);
-      border: 1px solid var(--border-gold);
-      color: var(--gold-bright);
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.8px;
-      text-transform: uppercase;
-      margin-bottom: 18px;
-    }
-
-    .hero h1 {
-      font-size: clamp(2.2rem, 4.6vw, 3.65rem);
-      line-height: 1.1;
-      font-weight: 800;
-      margin-bottom: 16px;
-    }
-
-    .hero h1 span {
-      color: var(--gold);
-    }
-
-    .hero p {
-      color: var(--text-muted);
-      font-size: 1.05rem;
-      max-width: 620px;
-      margin-bottom: 28px;
-    }
-
-    .hero-btns {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-
-    .highlights-glass {
-      background: var(--glass-card);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius-xl);
-      padding: 28px;
-      box-shadow: var(--shadow-deep);
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 16px;
-    }
-
-    .highlight-tile {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: var(--radius-md);
-      padding: 18px;
-    }
-
-    .highlight-num {
-      font-size: 1.65rem;
-      font-weight: 800;
-      color: var(--gold);
-    }
-
-    .highlight-text {
-      font-size: 0.86rem;
-      color: var(--text-muted);
-      margin-top: 4px;
-    }
-
-    /* Main Content Sections */
-    .section-wrap {
-      max-width: 1240px;
-      margin: 0 auto;
-      padding: 46px 24px;
-    }
-
-    .section-heading {
-      margin-bottom: 24px;
-    }
-
-    .section-heading h2 {
-      font-size: 1.95rem;
-      font-weight: 800;
-    }
-
-    .section-heading p {
-      color: var(--text-muted);
-      margin-top: 4px;
-    }
-
-    .toolbar {
-      background: var(--glass-card);
-      backdrop-filter: blur(14px);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius-lg);
-      padding: 16px;
-      margin-bottom: 26px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-
-    .filter-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .chip {
-      padding: 8px 16px;
-      border-radius: 10px;
-      border: 1px solid var(--border-soft);
-      background: rgba(255, 255, 255, 0.04);
-      color: var(--text-muted);
-      font-weight: 600;
-      font-size: 0.9rem;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .chip.active,
-    .chip:hover {
-      background: var(--gold);
-      color: #070a12;
-      border-color: var(--gold);
-    }
-
-    .search-box {
-      flex: 1;
-      min-width: 240px;
-      max-width: 340px;
-      padding: 10px 14px;
-      border-radius: 10px;
-      border: 1px solid var(--border-soft);
-      background: rgba(5, 8, 16, 0.78);
-      color: var(--text-main);
-      font-size: 0.92rem;
-      outline: none;
-    }
-
-    .search-box:focus {
-      border-color: var(--gold);
-    }
-
-    .inventory-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 22px;
-    }
-
-    .vehicle-card {
-      background: var(--glass-card);
-      backdrop-filter: blur(15px);
-      -webkit-backdrop-filter: blur(15px);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius-lg);
-      padding: 24px;
-      box-shadow: var(--shadow-deep);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 18px;
-      transition: transform 0.22s ease, border-color 0.22s ease;
-    }
-
-    .vehicle-card:hover {
-      transform: translateY(-5px);
-      border-color: var(--border-gold);
-    }
-
-    .card-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 10px;
-    }
-
-    .cat-tag {
-      font-size: 0.76rem;
-      font-weight: 700;
-      letter-spacing: 0.8px;
-      text-transform: uppercase;
-      color: var(--gold);
-    }
-
-    .avail-badge {
-      font-size: 0.75rem;
-      font-weight: 700;
-      padding: 3px 10px;
-      border-radius: 999px;
-      background: rgba(52, 211, 153, 0.15);
-      color: var(--success);
-      border: 1px solid rgba(52, 211, 153, 0.35);
-    }
-
-    .vehicle-card h3 {
-      font-size: 1.28rem;
-      margin-bottom: 8px;
-    }
-
-    .vehicle-card p {
-      color: var(--text-muted);
-      font-size: 0.93rem;
-    }
-
-    .spec-row {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-      margin-top: 14px;
-      padding-top: 14px;
-      border-top: 1px solid rgba(255, 255, 255, 0.09);
-      font-size: 0.8rem;
-      color: var(--text-soft);
-    }
-
-    .spec-row strong {
-      display: block;
-      color: var(--text-main);
-      font-size: 0.88rem;
-    }
-
-    .card-bottom {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      padding-top: 14px;
-      border-top: 1px solid rgba(255, 255, 255, 0.09);
-    }
-
-    .price-caption {
-      font-size: 0.75rem;
-      color: var(--text-soft);
-    }
-
-    .price-amount {
-      font-size: 1.15rem;
-      font-weight: 800;
-      color: var(--text-main);
-    }
-
-    .btn-compact {
-      padding: 9px 15px;
-      border-radius: 10px;
-      border: none;
-      background: var(--gold);
-      color: #070a12;
-      font-weight: 700;
-      font-size: 0.86rem;
-      cursor: pointer;
-    }
-
-    .btn-compact:hover {
-      background: var(--gold-bright);
-    }
-
-    .split-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
-      gap: 24px;
-    }
-
-    .panel-card {
-      background: var(--glass-card);
-      backdrop-filter: blur(15px);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius-xl);
-      padding: 30px;
-      box-shadow: var(--shadow-deep);
-    }
-
-    .feature-row {
-      padding: 14px 0;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.09);
-    }
-
-    .feature-row:last-child {
-      border-bottom: none;
-      padding-bottom: 0;
-    }
-
-    .feature-row h4 {
-      color: var(--gold);
-      font-size: 1.05rem;
-      margin-bottom: 4px;
-    }
-
-    .feature-row p {
-      color: var(--text-muted);
-      font-size: 0.92rem;
-    }
-
-    .field {
-      margin-bottom: 14px;
-    }
-
-    .field label {
-      display: block;
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      margin-bottom: 6px;
-    }
-
-    .input-field {
-      width: 100%;
-      padding: 11px 14px;
-      border-radius: 10px;
-      border: 1px solid var(--border-soft);
-      background: rgba(5, 8, 16, 0.8);
-      color: var(--text-main);
-      font-size: 0.94rem;
-      outline: none;
-    }
-
-    .input-field:focus {
-      border-color: var(--gold);
-    }
-
-    .status-note {
-      margin-top: 12px;
-      font-size: 0.9rem;
-      color: var(--success);
-      min-height: 20px;
-    }
-
-    /* Modal */
-    .modal-overlay {
-      position: fixed;
-      inset: 0;
-      background: rgba(2, 4, 10, 0.8);
-      backdrop-filter: blur(7px);
-      display: none;
-      place-items: center;
-      padding: 20px;
-      z-index: 100;
-    }
-
-    .modal-overlay.open {
-      display: grid;
-    }
-
-    .modal-box {
-      width: 100%;
-      max-width: 520px;
-      background: var(--glass-modal);
-      border: 1px solid var(--border-gold);
-      border-radius: var(--radius-xl);
-      padding: 28px;
-      box-shadow: var(--shadow-deep);
-    }
-
-    .modal-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 14px;
-    }
-
-    .modal-close {
-      width: 34px;
-      height: 34px;
-      border-radius: 9px;
-      border: 1px solid var(--border-soft);
-      background: rgba(255, 255, 255, 0.08);
-      color: var(--text-main);
-      font-size: 1.15rem;
-      cursor: pointer;
-    }
-
-    footer {
-      margin-top: 36px;
-      border-top: 1px solid var(--border-soft);
-      background: rgba(5, 7, 13, 0.9);
-      backdrop-filter: blur(12px);
-      padding: 26px 24px;
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 0.9rem;
-    }
-
-    @media (max-width: 920px) {
-      .hero {
-        grid-template-columns: 1fr;
-        padding-top: 48px;
-      }
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VisionAI - Text to Video Generator</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: radial-gradient(circle at top, #1a103c 0%, #09090b 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Navbar */
+        header {
+            width: 100%;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            background: linear-gradient(90deg, #a855f7, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .badge {
+            background: rgba(168, 85, 247, 0.2);
+            border: 1px solid #a855f7;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            color: #d8b4fe;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 900px;
+            width: 90%;
+            margin: 40px auto;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+
+        h1 span {
+            background: linear-gradient(90deg, #38bdf8, #818cf8, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        p.subtitle {
+            color: #a1a1aa;
+            font-size: 1.1rem;
+            margin-bottom: 35px;
+        }
+
+        /* Generator Card */
+        .generator-box {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+        }
+
+        textarea {
+            width: 100%;
+            height: 110px;
+            background: rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            padding: 15px;
+            color: #fff;
+            font-size: 16px;
+            resize: none;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        textarea:focus {
+            border-color: #a855f7;
+            box-shadow: 0 0 15px rgba(168, 85, 247, 0.3);
+        }
+
+        /* Controls Row */
+        .controls {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 20px;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .options {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        select {
+            background: #18181b;
+            color: #fff;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 10px 15px;
+            border-radius: 10px;
+            outline: none;
+            cursor: pointer;
+        }
+
+        button.generate-btn {
+            background: linear-gradient(90deg, #7e22ce, #ec4899);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        button.generate-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(236, 72, 153, 0.4);
+        }
+
+        button.generate-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        /* Sample Prompts */
+        .samples {
+            margin-top: 15px;
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            justify-content: flex-start;
+            align-items: center;
+            font-size: 13px;
+            color: #a1a1aa;
+        }
+
+        .sample-chip {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 5px 12px;
+            border-radius: 15px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .sample-chip:hover {
+            background: rgba(168, 85, 247, 0.3);
+            color: #fff;
+        }
+
+        /* Loading Section */
+        .loader-container {
+            display: none;
+            margin-top: 35px;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 16px;
+            border: 1px dashed rgba(168, 85, 247, 0.5);
+        }
+
+        .spinner {
+            width: 45px;
+            height: 45px;
+            border: 4px solid rgba(255, 255, 255, 0.1);
+            border-top: 4px solid #ec4899;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 15px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 8px;
+            background: #27272a;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-top: 15px;
+        }
+
+        .progress-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, #38bdf8, #ec4899);
+            transition: width 0.3s;
+        }
+
+        /* Output Video Section */
+        .result-container {
+            display: none;
+            margin-top: 35px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 20px;
+            padding: 20px;
+            text-align: left;
+        }
+
+        video {
+            width: 100%;
+            border-radius: 12px;
+            background: #000;
+            max-height: 480px;
+        }
+
+        .result-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 15px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .prompt-used {
+            color: #d4d4d8;
+            font-size: 14px;
+            max-width: 70%;
+        }
+
+        .download-btn {
+            background: #22c55e;
+            color: #000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: 0.2s;
+        }
+
+        .download-btn:hover {
+            background: #16a34a;
+        }
+    </style>
 </head>
 <body>
-  <div class="bg-car-photo" aria-hidden="true"></div>
-  <div class="bg-car-vignette" aria-hidden="true"></div>
 
-  <header>
-    <div class="nav-inner">
-      <a href="#" class="logo">
-        <div class="logo-mark">AM</div>
-        <div>Awan Motors <span>Khushab< Tanseer/span></div>
-      </a>
-      <nav class="nav-links">
-        <a href="#inventory">Cars</a>
-        <a href="#services">Services</a>
-        <a href="#contact">Contact</a>
-        <a href="#contact" class="btn-gold" style="padding: 9px 16px; font-size: 0.9rem;">Book Visit</a>
-      </nav>
-    </div>
-  </header>
+    <header>
+        <div class="logo">✨ VisionAI Studio</div>
+        <div class="badge">AI Video Engine v2.0</div>
+    </header>
 
-  <section class="hero">
-    <div class="hero-glass">
-      <div class="pill">Khushab Signature Car Showroom Tanseer</div>
-      <h1>Elegance &amp; Trust at <span>Awan Motors Khushab</span></h1>
-      <p>
-        Discover carefully inspected sedans, hatchbacks, and SUVs with transparent
-        market pricing, verified documents, and dependable buy-sell support in Khushab.
-      </p>
-      <div class="hero-btns">
-        <a href="#inventory" class="btn-gold">Explore Collection</a>
-        <a href="#contact" class="btn-outline">Schedule Showroom Visit</a>
-      </div>
-    </div>
+    <div class="container">
+        <h1>Apne Words ko <span>AI Video</span> Mein Badlein</h1>
+        <p class="subtitle">Jo bhi aap soch rahe hain neeche likhein, hamara AI usay video mein tabdeel kar dega.</p>
 
-    <div class="highlights-glass">
-      <div class="highlight-tile">
-        <div class="highlight-num">100%</div>
-        <div class="highlight-text">Verified Ownership &amp; Checks</div>
-      </div>
-      <div class="highlight-tile">
-        <div class="highlight-num">35+</div>
-        <div class="highlight-text">Curated Vehicles in Stock</div>
-      </div>
-      <div class="highlight-tile">
-        <div class="highlight-num">Exchange</div>
-        <div class="highlight-text">Easy Upgrade &amp; Trade-In</div>
-      </div>
-      <div class="highlight-tile">
-        <div class="highlight-num">Khushab</div>
-        <div class="highlight-text">Prime Local Showroom</div>
-      </div>
-    </div>
-  </section>
-
-  <main class="section-wrap" id="inventory">
-    <div class="section-heading">
-      <h2>Showroom Lineup</h2>
-      <p>Filter by vehicle type or search by car model and year.</p>
-    </div>
-
-    <div class="toolbar">
-      <div class="filter-group" role="tablist" aria-label="Vehicle categories">
-        <button class="chip active" data-cat="All">All Vehicles</button>
-        <button class="chip" data-cat="Sedan">Sedan</button>
-        <button class="chip" data-cat="SUV">SUV &amp; Crossover</button>
-        <button class="chip" data-cat="Hatchback">Hatchback</button>
-      </div>
-      <input
-        type="search"
-        id="searchCars"
-        class="search-box"
-        placeholder="Search Corolla, Civic, Alto, Sportage..."
-        aria-label="Search cars"
-      />
-    </div>
-
-    <div class="inventory-grid" id="inventoryGrid"></div>
-  </main>
-
-  <section class="section-wrap" id="services">
-    <div class="section-heading">
-      <h2>Showroom Standards &amp; Inquiry</h2>
-      <p>Direct assistance for buying, selling, and exchanging vehicles in Khushab.</p>
-    </div>
-
-    <div class="split-grid">
-      <div class="panel-card">
-        <h3 style="font-size: 1.32rem; margin-bottom: 10px;">Why Choose Awan Motors Khushab</h3>
-        <div class="feature-row">
-          <h4>Verified File &amp; Transfer Guidance</h4>
-          <p>Clear documentation and smooth buyer transfer support for complete peace of mind.</p>
-        </div>
-        <div class="feature-row">
-          <h4>Honest Market Valuation</h4>
-          <p>Fair pricing guided by vehicle condition, mileage, and current showroom demand.</p>
-        </div>
-        <div class="feature-row">
-          <h4>Buy, Sell &amp; Upgrade Deals</h4>
-          <p>Convenient options whether you are purchasing your next ride or selling yours.</p>
-        </div>
-      </div>
-
-      <div class="panel-card" id="contact">
-        <h3 style="font-size: 1.32rem; margin-bottom: 6px;">Showroom Location &amp; Inquiry</h3>
-        <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 16px;">
-          Main Sargodha–Mianwali Road, Khushab • Mon–Sat (9:30 AM – 8:00 PM)
-        </p>
-
-        <form id="leadForm">
-          <div class="field">
-            <label for="fullName">Full Name</label>
-            <input type="text" id="fullName" class="input-field" placeholder="Your name" required />
-          </div>
-          <div class="field">
-            <label for="phoneNum">Phone / WhatsApp</label>
-            <input type="tel" id="phoneNum" class="input-field" placeholder="+92 3XX XXXXXXX" required />
-          </div>
-          <div class="field">
-            <label for="carNote">Car Model or Request</label>
-            <input type="text" id="carNote" class="input-field" placeholder="e.g. Honda Civic Oriel or car exchange" required />
-          </div>
-          <button type="submit" class="btn-gold" style="width: 100%;">Send Showroom Request</button>
-          <div class="status-note" id="leadStatus"></div>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <div class="modal-overlay" id="vehicleModal" role="dialog" aria-modal="true" aria-labelledby="vModalTitle">
-    <div class="modal-box">
-      <div class="modal-top">
-        <h3 id="vModalTitle">Vehicle Overview</h3>
-        <button class="modal-close" id="closeVModal" aria-label="Close">&times;</button>
-      </div>
-      <p id="vModalDesc" style="color: var(--text-muted); margin-bottom: 14px;"></p>
-      <div id="vModalInfo" style="font-size: 0.94rem; margin-bottom: 18px;"></div>
-      <button class="btn-gold" id="vModalSelect" style="width: 100%;">Inquire About This Car</button>
-    </div>
-  </div>
-
-  <footer>
-    &copy; 2026 Awan Motors Khushab. All rights reserved.
-  </footer>
-
-  <script>
-    const cars = [
-      {
-        id: 1,
-        title: "Toyota Corolla Altis 1.6",
-        cat: "Sedan",
-        year: "2021",
-        km: "42,000 km",
-        gear: "Automatic",
-        price: "PKR 4,850,000",
-        status: "In Stock",
-        desc: "Refined daily sedan with clean cabin trim, smooth drive, and complete service records."
-      },
-      {
-        id: 2,
-        title: "Honda Civic Oriel 1.5 Turbo",
-        cat: "Sedan",
-        year: "2022",
-        km: "34,000 km",
-        gear: "CVT Auto",
-        price: "PKR 7,150,000",
-        status: "In Stock",
-        desc: "Sharp road presence, responsive turbo engine, and well-maintained interior."
-      },
-      {
-        id: 3,
-        title: "Kia Sportage AWD",
-        cat: "SUV",
-        year: "2022",
-        km: "38,500 km",
-        gear: "6-Speed Auto",
-        price: "PKR 7,850,000",
-        status: "In Stock",
-        desc: "Spacious family SUV with panoramic roof, confident stance, and smooth highway comfort."
-      },
-      {
-        id: 4,
-        title: "Honda HR-V VTi",
-        cat: "SUV",
-        year: "2023",
-        km: "18,000 km",
-        gear: "CVT Auto",
-        price: "PKR 7,400,000",
-        status: "In Stock",
-        desc: "Contemporary crossover with modern cabin features and clean body condition."
-      },
-      {
-        id: 5,
-        title: "Suzuki Alto VXL AGS",
-        cat: "Hatchback",
-        year: "2022",
-        km: "29,500 km",
-        gear: "AGS Auto",
-        price: "PKR 2,950,000",
-        status: "In Stock",
-        desc: "Economical city hatchback ideal for everyday commuting and easy parking."
-      },
-      {
-        id: 6,
-        title: "Daihatsu Mira Custom",
-        cat: "Hatchback",
-        year: "2020",
-        km: "51,000 km",
-        gear: "Automatic",
-        price: "PKR 2,680,000",
-        status: "In Stock",
-        desc: "Fuel-smart Japanese compact car with practical cabin space and reliable performance."
-      }
-    ];
-
-    let selectedCat = "All";
-    let queryText = "";
-    let pickedVehicle = "";
-
-    const grid = document.getElementById("inventoryGrid");
-    const searchInput = document.getElementById("searchCars");
-    const chips = document.querySelectorAll(".chip");
-    const vModal = document.getElementById("vehicleModal");
-    const closeVModal = document.getElementById("closeVModal");
-    const vModalSelect = document.getElementById("vModalSelect");
-    const leadForm = document.getElementById("leadForm");
-    const leadStatus = document.getElementById("leadStatus");
-
-    function renderInventory() {
-      const list = cars.filter((c) => {
-        const matchCat = selectedCat === "All" || c.cat === selectedCat;
-        const matchSearch =
-          c.title.toLowerCase().includes(queryText.toLowerCase()) ||
-          c.cat.toLowerCase().includes(queryText.toLowerCase()) ||
-          c.year.includes(queryText);
-        return matchCat && matchSearch;
-      });
-
-      if (!list.length) {
-        grid.innerHTML = `
-          <div class="panel-card" style="grid-column: 1 / -1; text-align: center;">
-            <h3>No matching cars found</h3>
-            <p style="color: var(--text-muted); margin-top: 6px;">Try another search term or view All Vehicles.</p>
-          </div>
-        `;
-        return;
-      }
-
-      grid.innerHTML = list
-        .map(
-          (c) => `
-          <article class="vehicle-card">
-            <div>
-              <div class="card-top">
-                <span class="cat-tag">${c.cat}</span>
-                <span class="avail-badge">${c.status}</span>
-              </div>
-              <h3>${c.title}</h3>
-              <p>${c.desc}</p>
-              <div class="spec-row">
-                <div><span>Model</span><strong>${c.year}</strong></div>
-                <div><span>Mileage</span><strong>${c.km}</strong></div>
-                <div><span>Gearbox</span><strong>${c.gear}</strong></div>
-              </div>
+        <div class="generator-box">
+            <textarea id="promptInput" placeholder="Apna prompt likhein... Misal: A futuristic cyberpunk city at night with flying cars and neon lights, 4k cinematic..."></textarea>
+            
+            <div class="samples">
+                <span>Try Prompts:</span>
+                <span class="sample-chip" onclick="setPrompt('A cinematic drone shot of snowy mountains at sunrise, 4k')">🏔️ Snowy Mountains</span>
+                <span class="sample-chip" onclick="setPrompt('Cyberpunk futuristic city with neon lights in rain, realistic')">🌃 Cyberpunk City</span>
+                <span class="sample-chip" onclick="setPrompt('An astronaut walking on Mars surface, cinematic lighting')">🚀 Astronaut on Mars</span>
             </div>
-            <div class="card-bottom">
-              <div>
-                <div class="price-caption">Demand</div>
-                <div class="price-amount">${c.price}</div>
-              </div>
-              <button class="btn-compact" onclick="viewVehicle(${c.id})">Details</button>
+
+            <div class="controls">
+                <div class="options">
+                    <select id="aspectRatio">
+                        <option value="16:9">Ratio: 16:9 (YouTube)</option>
+                        <option value="9:16">Ratio: 9:16 (TikTok / Reels)</option>
+                        <option value="1:1">Ratio: 1:1 (Instagram)</option>
+                    </select>
+
+                    <select id="videoStyle">
+                        <option value="Cinematic">Style: Cinematic</option>
+                        <option value="3D Animation">Style: 3D Animation</option>
+                        <option value="Anime">Style: Anime</option>
+                        <option value="Hyper-Realistic">Style: Hyper-Realistic</option>
+                    </select>
+
+                    <select id="duration">
+                        <option value="5s">Duration: 5 Seconds</option>
+                        <option value="10s">Duration: 10 Seconds</option>
+                    </select>
+                </div>
+
+                <button class="generate-btn" id="generateBtn" onclick="generateVideo()">
+                    ⚡ Generate Video
+                </button>
             </div>
-          </article>
-        `
-        )
-        .join("");
-    }
+        </div>
 
-    window.viewVehicle = function (id) {
-      const item = cars.find((x) => x.id === id);
-      if (!item) return;
-      pickedVehicle = `${item.title} (${item.year})`;
-      document.getElementById("vModalTitle").textContent = item.title;
-      document.getElementById("vModalDesc").textContent = item.desc;
-      document.getElementById("vModalInfo").innerHTML = `
-        <strong>Category:</strong> ${item.cat} &nbsp;|&nbsp;
-        <strong>Model:</strong> ${item.year}<br/>
-        <strong>Mileage:</strong> ${item.km} &nbsp;|&nbsp;
-        <strong>Gearbox:</strong> ${item.gear}<br/>
-        <strong>Price:</strong> <span style="color: var(--gold); font-weight: 800;">${item.price}</span>
-      `;
-      vModal.classList.add("open");
-    };
+        <!-- Loading Animation -->
+        <div class="loader-container" id="loaderBox">
+            <div class="spinner"></div>
+            <h3 id="statusText">AI aapka prompt samajh raha hai...</h3>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+        </div>
 
-    closeVModal.addEventListener("click", () => vModal.classList.remove("open"));
-    vModal.addEventListener("click", (e) => {
-      if (e.target === vModal) vModal.classList.remove("open");
-    });
-
-    vModalSelect.addEventListener("click", () => {
-      document.getElementById("carNote").value = `Interested in ${pickedVehicle}`;
-      vModal.classList.remove("open");
-      document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
-    });
-
-    chips.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        chips.forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        selectedCat = btn.dataset.cat;
-        renderInventory();
-      });
-    });
-
-    searchInput.addEventListener("input", (e) => {
-      queryText = e.target.value.trim();
-      renderInventory();
-    });
-
-    leadForm.addEventListener("submit", (e) => {
-      e.preventDefault();
-      const buyer = document.getElementById("fullName").value.trim();
-      leadStatus.textContent = `Thank you, ${buyer}! Your inquiry for Awan Motors Khushab has been submitted.`;
-      leadForm.reset();
-    });
-
-    renderInventory();
-  </script>
-</body>
-</html>
+        <!-- Video Result -->
+        <div class="result-container" id="resultBox">
+            <video id="outputVideo" controls autoplay loop></video>
+            <div class="result-footer">
